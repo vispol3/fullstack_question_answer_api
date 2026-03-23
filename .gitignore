@@ -1,0 +1,6 @@
+.linux-venv/
+linux-venv/
+.env
+__pycache__/
+.vscode/
+.pytest_cache/
