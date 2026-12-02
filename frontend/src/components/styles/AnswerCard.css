@@ -1,0 +1,215 @@
+
+.answer-card {
+    display: flex;
+    gap: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 15px;
+    position: relative;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.answer-card.correct-answer {
+    border-color: #5eba7d;
+    background-color: #f2f9f5;
+}
+
+.answer-card .metrics {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 60px;
+    color: #64748b;
+}
+
+.answer-card .rating-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #334155;
+}
+
+.answer-card .rating-label {
+    font-size: 0.8rem;
+}
+
+.answer-card .main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.answer-card .answer-header {
+    display: flex;
+    gap: 12px;
+    font-size: 0.85rem;
+}
+
+.answer-card .answer-author {
+    font-weight: 600;
+    color: #0ea5e9;
+}
+
+.answer-card .answer-date {
+    color: #94a3b8;
+}
+
+.answer-card .answer-content {
+    color: #334155;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.answer-card .actions {
+    margin-top: auto;
+}
+
+.answer-card .owner-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+    border-top: 1px dashed #f1f5f9;
+    padding-top: 8px;
+}
+
+.answer-card .owner-actions button {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.answer-card .owner-actions .edit-btn {
+    color: #64748b;
+}
+
+.answer-card .owner-actions .edit-btn:hover {
+    color: #0ea5e9;
+    text-decoration: underline;
+}
+
+.answer-card .owner-actions .delete-btn {
+    color: #94a3b8;
+}
+
+.answer-card .owner-actions .delete-btn:hover {
+    color: #ef4444;
+    text-decoration: underline;
+}
+
+.question-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #f1f5f9;
+    gap: 20px;
+}
+
+.voting-block {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background-color: #f1f5f9;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.voting-block:hover {
+    background-color: #e2e8f0;
+}
+
+.voting-block img {
+    width: 20px;
+    height: 20px;
+}
+
+.voting-block .rating-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #334155;
+}
+
+.voting-block.liked {
+    background-color: #fee2e2;
+}
+
+.voting-block.liked .rating-value {
+    color: #dc2626;
+}
+
+.author-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-controls button {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.author-controls .edit-btn {
+    color: #64748b;
+}
+
+.author-controls .edit-btn:hover {
+    color: #0ea5e9;
+    text-decoration: underline;
+}
+
+.author-controls .delete-btn {
+    color: #94a3b8;
+}
+
+.author-controls .delete-btn:hover {
+    color: #ef4444;
+    text-decoration: underline;
+}
+
+.correct-btn {
+    width: 30px;
+    height: 30px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    filter: grayscale(1);
+}
+
+.correct-btn.active {
+    filter: none;
+}
+
+.correct-btn:hover {
+    transform: scale(1.2);
+}
+
+.correct-badge {
+    width: 30px;
+    height: 30px;
+    margin-top: 10px;
+    cursor: default;
+}
+
+.answer-card.correct-answer::before {
+    content: "";
+    width: 5px;
+    background-color: #5eba7d;
+    margin: -15px 15px -15px -15px;
+    border-radius: 8px 0 0 8px;
+}

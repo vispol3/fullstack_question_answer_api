@@ -1,0 +1,62 @@
+
+.user-profile-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.profile-info {
+    border-bottom: 1px solid #e3e6e8;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.profile-info h1 {
+    font-size: 2rem;
+    color: #232629;
+    margin-bottom: 15px;
+}
+
+.bio-section {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #3b4045;
+    background-color: #f8f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #0ea5e9;
+}
+
+.bio-section strong {
+    color: #232629;
+}
+
+.bio-text {
+    color: #6a737c;
+    font-style: italic;
+}
+.user-questions-section {
+    margin-top: 20px;
+}
+
+.user-questions-section h2 {
+    font-size: 1.5rem;
+    color: #232629;
+    margin-bottom: 20px;
+}
+
+.questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.no-questions-msg {
+    padding: 30px;
+    text-align: center;
+    background-color: #fdf7e2;
+    border: 1px solid #e6cf7e;
+    border-radius: 6px;
+    color: #6a737c;
+}

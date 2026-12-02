@@ -1,0 +1,23 @@
+
+.app-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+header {
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+    font-weight: bold;
+}
+
+.content {
+    padding-top: 20px;
+}

@@ -1,0 +1,306 @@
+.question-detail-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.question-header {
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.question-header h1 {
+    font-size: 2rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.question-meta {
+    font-size: 0.9rem;
+    color: #64748b;
+    display: flex;
+    gap: 20px;
+}
+
+.question-body {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+    color: #334155;
+    margin-bottom: 30px;
+}
+
+.question-content {
+    white-space: pre-wrap;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.owner-actions {
+    display: flex;
+    justify-content: flex-start;
+    /* Розміщує кнопки на початку рядка */
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #f1f5f9;
+    /* Тонка лінія над кнопками */
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 40px 0;
+}
+
+.answers-section h3 {
+    font-size: 1.5rem;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.answers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.no-answers {
+    text-align: center;
+    color: #94a3b8;
+    padding: 40px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 2px dashed #e2e8f0;
+}
+
+.loading {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 1.2rem;
+    color: #64748b;
+}
+
+.actions-container {
+    display: flex;
+    gap: 12px;
+}
+
+.actions-container .edit-btn {
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.actions-container .edit-btn:hover {
+    background-color: #0284c7;
+    transform: translateY(-1px);
+}
+
+.actions-container .delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.actions-container .delete-btn:hover {
+    background-color: #dc2626;
+    color: #ffffff;
+    border-color: #dc2626;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(220, 38, 38, 0.15);
+}
+
+.actions-container .delete-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.add-answer-container {
+    margin-top: 40px;
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.add-answer-container h3 {
+    font-size: 1.25rem;
+    color: #1e293b;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.add-answer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.add-answer-form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #1e293b;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    transition: all 0.2s ease-in-out;
+    resize: vertical;
+    min-height: 120px;
+}
+
+.add-answer-form textarea:focus {
+    outline: none;
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.12);
+}
+
+.add-answer-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.add-answer-form .save-btn {
+    align-self: flex-start;
+    background-color: #0ea5e9;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.add-answer-form .save-btn:hover {
+    background-color: #0284c7;
+    transform: translateY(-1px);
+}
+
+.add-answer-form .save-btn:active {
+    background-color: #0369a1;
+    transform: translateY(0);
+}
+
+.auth-prompt {
+    margin-top: 30px;
+    padding: 16px;
+    background-color: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.voting-zone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 8px 15px;
+    width: fit-content;
+    background-color: #f1f5f9;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.voting-zone:hover {
+    background-color: #e2e8f0;
+    transform: scale(1.05);
+}
+
+.voting-zone img {
+    width: 22px;
+    height: 22px;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.voting-zone:active img {
+    transform: scale(1.3);
+}
+
+.voting-zone span {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.voting-zone.liked {
+    background-color: #fee2e2;
+}
+
+.voting-zone.liked span {
+    color: #dc2626;
+}
+
+.answers-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.answers-header-container h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #232629;
+}
+
+.sort-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sort-wrapper label {
+    font-size: 0.9rem;
+    color: #6a737c;
+    font-weight: 500;
+}
+
+.select-answ-sort {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border: 1px solid #babfc4;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #3b4045;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%236A737C%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 10px auto;
+    padding-right: 30px;
+}
+
+.select-answ-sort:hover {
+    border-color: #838c95;
+}
+
+.select-answ-sort:focus {
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15);
+}

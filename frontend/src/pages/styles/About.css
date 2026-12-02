@@ -1,0 +1,124 @@
+.about-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.about-hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    border-radius: 16px;
+    margin-bottom: 40px;
+    border: 1px solid #bae6fd;
+}
+
+.about-hero h1 {
+    font-size: 2.2rem;
+    color: #0369a1;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: #334155;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.about-features {
+    margin-bottom: 50px;
+}
+
+.about-features h2,
+.about-tech h2 {
+    font-size: 1.6rem;
+    color: #0f172a;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.feature-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.feature-item h3 {
+    margin: 0 0 10px 0;
+    color: #0f172a;
+    font-size: 1.2rem;
+}
+
+.feature-item p {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.tech-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tech-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tech-card:hover {
+    transform: translateX(5px);
+    border-color: #0ea5e9;
+}
+
+.tech-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.tech-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #0f172a;
+}
+
+.tech-badge {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.tech-desc {
+    color: #475569;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
